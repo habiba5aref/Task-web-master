@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interior Design Landing Page</title>
+  <link rel="stylesheet" href="boots/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white px-4">
+    <div class="container">
+      <a class="navbar-brand" href="#">VivaDecor</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav mx-auto gap-4">
+          <li class="nav-item"><a class="nav-link fw-medium" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="#">Contact</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="#">Support</a></li>
+        </ul>
+        <button class="btn btn-dark ms-auto">Sign Up</button>
+      </div>
+    </div>
+  </nav>
+<!--Home Section-->
+<section class="home-section">
+  <div class="container">
+    <div class="home-wrapper">
+
+      <div class="home-text">
+        <h1>Interior Design</h1>
+        <p>
+          Step into a world where the art of Interior Design is meticulously crafted
+          to bring together timeless elegance and cutting-edge modern innovation,Allowing you to transform your living
+          spaces into the epitome of luxury and sophistication
+        </p>
+
+        <button class="cta-btn">Start Project</button>
+
+        <div class="counters">
+          <div class="counter-box">
+            <h2 class="counter-number" data-target="400">0</h2>
+            <p>Project Complete</p>
+          </div>
+          <div class="counter-box">
+            <h2 class="counter-number" data-target="600">0</h2>
+            <p>Satisfied Clients</p>
+          </div>
+          <div class="counter-box">
+            <h2 class="counter-number" data-target="100">0</h2>
+            <p>Unique Styles</p>
+          </div>
+        </div>
+      </div>
+      <div class="home-images">
+        <img src="imgs/imgs/Image.png" alt="Top Image" class="top-img">
+
+        <div class="img-box">
+          <div class="img-border"></div>
+          <img src="imgs/imgs/cbc82576f8bfdcac31b86e0b93dd464c3569ada4.jpg" alt="Bottom Image" class="bottom-img">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- Services Section -->
+  <section class="services-section">
+    <div class="container">
+    <div class="service-title">
+  <div class="section-line"></div>
+  <h2>Our Services</h2>
+</div>
+  <div class="container services-grid">
+    <div class="service-box">
+      <img src="imgs/imgs/Lighting design icon.png" alt="Lighting Design" />
+      <div class="service-text">
+        <h3>Lighting Design</h3>
+        <p>Achieve the perfect balance of ambient, task, and accent lighting for a functional atmosphere.</p>
+      </div>
+    </div>
+
+    <div class="service-box">
+      <img src="imgs/imgs/Interior design icon.png" alt="" />
+      <div class="service-text">
+        <h3>Interior Design</h3>
+        <p>From concept to completion, we oversee every detail to bring your vision to life efficiently.</p>
+      </div>
+    </div>
+
+    <div class="service-box">
+      <img src="imgs/imgs/Outdoor design icon.png" alt="" />
+      <div class="service-text">
+        <h3>Outdoor Design</h3>
+        <p>Celebrate the changing seasons with our seasonal outdoor decor services.</p>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+  <!--Drem Section-->
+
+<section class="dream-section">
+  <div class="container">
+    <div class="dream-content">
+      <div class="dream-image">
+        <img src="imgs/imgs/Image (1).png" alt="Living Room">
+      </div>
+      <div class="dream-text">
+        <h2>Designing Your Dream<br>With Brilliance</h2>
+        <p>
+          Elevate your spaces with bespoke interior designs that reflect your unique style and aspirations, crafted with precision and brilliance for an unforgettable living experience.
+        </p>
+
+        <div class="services-toggle">
+          <button class="toggle-btn" onclick="toggleContent('living')">
+            Living Room Interior Design <span>+</span>
+          </button>
+          <div class="toggle-content" id="living">
+            Tailored living room concepts to match your taste.
+          </div><hr>
+
+          <button class="toggle-btn" onclick="toggleContent('office')">
+            Commercial Office Room Interior Design <span>+</span>
+          </button>
+          <div class="toggle-content" id="office">
+            Elegant, functional office spaces for productivity.
+          </div>
+        </div>
+        <hr>
+
+        <a href="#" class="learn-btn">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Section: Three Steps -->
+<section class="three-steps">
+  <div class="container">
+    <h2 class="section-title">Designing Your Dream in Three Simple Steps</h2>
+    <div class="content">
+      <div class="text-steps">
+        <div class="step">
+          <div class="icon"><i class="fa-solid fa-rocket"></i></div>
+          <div>
+            <h3>Start Project</h3>
+            <p>Embark on your design adventure by initiating your project. Share your vision and set the stage for a bespoke design experience.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <div>
+            <h3>Craft</h3>
+            <p>Collaborate closely to achieve design excellence, refining your vision and crafting brilliance into every aspect of your space.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="icon"><i class="fa-solid fa-circle-check"></i></div>
+          <div>
+            <h3>Execute</h3>
+            <p>Witness your vision becoming a reality as we execute the design plan with precision. Celebrate the joy of your newly transformed space.</p>
+          </div>
+        </div>
+      </div>
+      <div class="image-steps">
+        <img src="imgs/imgs/79babf3017497c6191cb773fb741bd9893bb6527.jpg" alt="Interior Room">
+      </div>
+    </div>
+  </div>
+</section>
+<!--Testimonial-->
+<section class="testimonial-section">
+  <div class="testimonial-container">
+    <div class="testimonial-image"></div>
+
+    <div class="testimonial-cards">
+      <h2 class="testimonial-title">What Our Customers Say About Us</h2>
+
+      <div class="card-wrapper">
+        <div class="testimonial-card">
+          <p>Working with your design team was an absolute pleasure. The attention to detail and creativity exceeded my expectations. Thank you for making my home beautiful!”</p>
+          <div class="user-info">
+            <img src="imgs/imgs/Mask group.png" alt="User 1">
+            <div>
+              <h4>Sophie Carter</h4>
+              <small>New York, USA</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card second-card">
+          <p>Exceptional service! From the initial consultation to the final reveal, your team demonstrated professionalism and a keen eye for design. Highly recommend!”</p>
+          <div class="user-info">
+            <img src="imgs/imgs/Mask group (1).png" alt="User 2">
+            <div>
+              <h4>James Bennett</h4>
+              <small>Toronto, Canada</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-nav">
+        <button>&larr;</button>
+        <button>&rarr;</button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Section: Newsletter -->
+<section class="newsletter">
+  <div class="container">
+    <h2>Subscribe to Our Newsletter for Design Insights</h2>
+    <p>Be the first to discover trends, inspirations, and special offers <br> as we bring the world of design directly to your inbox.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container footer-content">
+    <div class="footer-brand">
+      <h3>VivaDecor</h3>
+      <p>VivaDecor your premier destination <br> for luxury and modern interior design</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Our Services</h4>
+      <ul>
+        <li>Interior design</li>
+        <li>Outdoor design</li>
+        <li>Lighting design</li>
+        <li>Office design</li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Company</h4>
+      <ul>
+        <li>Reviews</li>
+        <li>Careers</li>
+        <li>Pricing</li>
+        <li>Press Inquiries</li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Contact</h4>
+      <ul>
+        <li>info@vivadecor.com</li>
+        <li>Design Avenue Cityville</li>
+        <li>CA 90210 United States</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
